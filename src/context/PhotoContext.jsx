@@ -6,7 +6,7 @@ export function PhotoProvider({ children }) {
   const [savedPhotos, setSavedPhotos] = useState([])
 
   function addPhoto(photo) {
-    setSavedPhotos([...savedPhotos, photo])
+    setSavedPhotos(prev => [...prev, photo])
   }
 
   return (

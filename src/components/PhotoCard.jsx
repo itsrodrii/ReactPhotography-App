@@ -5,9 +5,12 @@ function PhotoCard({ photo }) {
   const { addPhoto } = useContext(PhotoContext)
 
   return (
-    <div>
+    <div className="photo-card">
       <img src={photo.urls.small} alt={photo.alt_description} />
-      <button onClick={() => addPhoto(photo)}>Save</button>
+      <div className="photo-info">
+        <p>{photo.user.name}</p>
+        <button onClick={() => addPhoto(photo)}>Save</button>
+      </div>
     </div>
   )
 }

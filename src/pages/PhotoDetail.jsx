@@ -1,5 +1,13 @@
+import { useParams } from "react-router-dom"
+
 function PhotoDetail() {
-  return <h1>Photo Detail Page</h1>
+  const { id } = useParams()
+  return (
+    <div>
+      <h1>Photo Detail</h1>
+      <p>Photo ID: {id}</p>
+    </div>
+  )
 }
 
 export default PhotoDetail

@@ -15,11 +15,10 @@ function Home() {
     loadPhotos()
   }, [])
 
-  if (loading) return <p>Loading...</p>
+  if (loading) return <h2>Loading...</h2>
 
   return (
-    <div>
-      <h1>Photography Inspiration</h1>
+    <div className="photo-grid">
       {photos.map(photo => (
         <PhotoCard key={photo.id} photo={photo} />
       ))}
