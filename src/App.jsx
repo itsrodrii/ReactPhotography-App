@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom"
 import Sidebar from "./components/Sidebar"
 import Home from "./pages/Home"
-import Search from "./pages/Search"
+import Search from "./pages/search"
 import Collections from "./pages/Collections"
 import PhotoDetail from "./pages/PhotoDetail"
 import NotFound from "./pages/NotFound"
